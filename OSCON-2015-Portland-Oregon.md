@@ -1,5 +1,6 @@
 # OSCON 2015 Portland Oregon 
-Official Site - http://www.oscon.com/open-source-2015
+Official Site - http://www.oscon.com/open-source-2015  
+Pic of me at OSCON - https://www.flickr.com/photos/oreillyconf/19755670928/in/album-72157656114202005/
 
 ## Summary
 * GitHub GitHub GitHub  
