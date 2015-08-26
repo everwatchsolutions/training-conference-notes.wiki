@@ -18,14 +18,15 @@ A permissive free software licence is a class of free software licence with mini
 
 ## Talks
 ### Everything I wish I knew when I started using GitHub
-http://www.oscon.com/open-source-2015/public/schedule/detail/43710
+http://www.oscon.com/open-source-2015/public/schedule/detail/43710  
 Unfortunately this talks room hit maximum capacity 15min prior to starting and I could attend. I am still waiting for the slides to be posted to review them
 
-### 99 Ways to Kill and Open Source Project - http://www.oscon.com/open-source-2015/public/schedule/detail/42193
+### 99 Ways to Kill and Open Source Project  
+http://www.oscon.com/open-source-2015/public/schedule/detail/42193  
 This talk was good but pretty much sumed up common sense and talked about 99 ways to not be stupid.  The presenter was entertaining however the slides are not posted.
 
-### Open Source Licensing and Intellectual Property
-http://www.oscon.com/open-source-2015/public/schedule/detail/41781
+### Open Source Licensing and Intellectual Property  
+http://www.oscon.com/open-source-2015/public/schedule/detail/41781  
 This presentation was given by Ben Balter and went into detail on different licensing for software projects and described in detail the information on http://choosealicense.com/
 
 Also of note was chosing now liscense doesn’t mean your code isn’t by default under copywriter law http://choosealicense.com/no-license/
@@ -39,6 +40,14 @@ Ben demoed a script he created that pulls all and displays all license dependanc
 
 
 https://developer.github.com/v3/licenses/
+
+### USDS and 18F
+Hacking government bureaucracy one project a time.
+I bought a Fast Company magazine on the way to Portland for its article "Inside Obama's Stealth Startup"  The article is focused on US Digital Services on 18 F. It mentions Mickey Dickerson who I met at OSCON.  Great Guy and great talk if you have time to watch.
+
+Article on Obama and Mickey Dickerson - http://www.fastcompany.com/3046756/obama-and-his-geeks  
+Mikey Dickerson OSCON Talk - http://www.youtube.com/embed/y6nMQg9qs7k?autoplay=1  
+Digital Playbook is here - https://playbook.cio.gov/  
 
 ### Large Scale Refactoring with confidence
 http://www.oscon.com/open-source-2015/public/schedule/detail/41888
@@ -64,10 +73,6 @@ http://www.oscon.com/open-source-2015/public/schedule/detail/44987
 ### Change Making Open Source in the Government
 http://www.oscon.com/open-source-2015/public/schedule/detail/44871
 
-### USDS
-Hacking government bureaucracy one project a time.
-I bought a Fast Company magazine on the way to Portland for its article "Inside Obama's Stealth Startup"  The article is focused on US Digital Services on 18 F. It mentions Mickey Dickerson who I met at OSCON.  Great Guy and great talk if you have time to watch.
-
-Article on Obama and Mickey Dickerson - http://www.fastcompany.com/3046756/obama-and-his-geeks
-Mikey Dickerson OSCON Talk - http://www.youtube.com/embed/y6nMQg9qs7k?autoplay=1
-Digital Playbook is here - https://playbook.cio.gov/
+### Oregon Brewers Fest
+http://www.oregonbrewfest.com/  
+I stop by here one night after the conference.  If you ever get the chance to try Riwaka Secret from Parrot Dog don't pass it up http://parrotdog.co.nz/beers/riwaka-secret/
