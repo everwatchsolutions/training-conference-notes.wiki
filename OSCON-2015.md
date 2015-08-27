@@ -61,12 +61,21 @@ http://www.oscon.com/open-source-2015/public/schedule/detail/42489
 
 ### Facebook Open sources at scale
 http://www.oscon.com/open-source-2015/public/schedule/detail/44992
+Video - http://www.oscon.com/open-source-2015/public/schedule/detail/44992
+
+### Selling Open Source
+Slides - http://www.oscon.com/open-source-2015/public/schedule/detail/41491  
+
+### Raspberry Pi Hacks  
+Slides - http://cdn.oreillystatic.com/en/assets/1/event/129/Raspberry%20Pi%20hacks%20Presentation.pdf
 
 ### Docker in Production
-http://www.oscon.com/open-source-2015/public/schedule/detail/42037
+http://www.oscon.com/open-source-2015/public/schedule/detail/42037  
+Slides - http://www.oscon.com/open-source-2015/public/schedule/detail/42037
 
 ### Future talk 
 http://www.oscon.com/open-source-2015/public/schedule/detail/44917
+Video - http://www.oscon.com/open-source-2015/public/schedule/detail/44917
 
 ### Making Architecture Matter
 http://www.oscon.com/open-source-2015/public/schedule/detail/43535
