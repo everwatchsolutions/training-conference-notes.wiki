@@ -1,10 +1,13 @@
-# OSCON 2015 Portland Oregon 
-Official Site - http://www.oscon.com/open-source-2015  
-Pic of me at OSCON - https://www.flickr.com/photos/oreillyconf/19755670928/in/album-72157656114202005/
+# OSCON 2015 
+**Where**- Portland Oregon  
+**When** 20 - 24 July 2015  
+**Official Site** - http://www.oscon.com/open-source-2015  
+**Pic of me at OSCON** - https://www.flickr.com/photos/oreillyconf/19755670928/in/album-72157656114202005/
 
 ## Summary
 * GitHub GitHub GitHub  
-GitHub wasn’t just a major sponsor of OSCON 2015 they held multiple talks and session focus on the productivity and collaboration benefits of social coding using GitHub. 
+GitHub wasn’t just a major sponsor of OSCON 2015 they held multiple talks and session focus on the productivity and collaboration benefits of social coding using GitHub.  
+* Google Code is read only - Telling users to move to GitHub to "meet developers where developer are" http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html
 * Open Source Has Won over proprietary software
 * Inner Source was a big theme  
 Inner Source is the leveraging of Open Source Software development practices within the confines of a corporate environment. As such, it refers to the process of developing software at an organization that has adopted OSS development practices.
