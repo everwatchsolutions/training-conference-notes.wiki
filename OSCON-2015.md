@@ -60,7 +60,7 @@ http://www.oscon.com/open-source-2015/public/schedule/detail/41888
 http://www.oscon.com/open-source-2015/public/schedule/detail/42489
 
 ### Facebook Open sources at scale
-http://www.oscon.com/open-source-2015/public/schedule/detail/44992
+http://www.oscon.com/open-source-2015/public/schedule/detail/44992  
 Video - http://www.oscon.com/open-source-2015/public/schedule/detail/44992
 
 ### Selling Open Source
@@ -74,7 +74,7 @@ http://www.oscon.com/open-source-2015/public/schedule/detail/42037
 Slides - http://www.oscon.com/open-source-2015/public/schedule/detail/42037
 
 ### Future talk 
-http://www.oscon.com/open-source-2015/public/schedule/detail/44917
+http://www.oscon.com/open-source-2015/public/schedule/detail/44917  
 Video - http://www.oscon.com/open-source-2015/public/schedule/detail/44917
 
 ### Making Architecture Matter
