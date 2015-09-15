@@ -7,5 +7,7 @@
 
 
 ### Take Aways
+Facilitation of meetings, or just simply being a facilitator, is more an art form than a checklist.  A facilitator must be a neutral presence in the meeting, whether they are a third-party or member of the team, and keep the participants on track towards their goal.  This is not an easy task, and is not governed by a specific set of instructions on how to do it correctly, hence the 'art' aspect of it.
+
 * The mind can only absorb what the butt can tolerate.
 
