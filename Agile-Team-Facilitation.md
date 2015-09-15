@@ -11,3 +11,8 @@ Facilitation of meetings, or just simply being a facilitator, is more an art for
 
 * The mind can only absorb what the butt can tolerate.
 
+### Powerful Questions
+* What else?
+* What's next?
+* Can you tell me more?
+* What's important?
