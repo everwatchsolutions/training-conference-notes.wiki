@@ -7,4 +7,5 @@
 
 
 ### Take Aways
+* The mind can only absorb what the butt can tolerate.
 
