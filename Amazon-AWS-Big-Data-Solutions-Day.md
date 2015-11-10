@@ -3,7 +3,7 @@
 **When** 10 Nov 2015  
 **Vendor** -    https://aws.amazon.com/federal/events/Big_Data_Solutions_Day/
 
-## Agenda
+### Agenda
 Time 
 Description	Speaker
 8:00 am	Breakfast	 
@@ -71,3 +71,5 @@ Data processing and analysis is where big data is most often consumed, driving b
 Close	
 Bill Jacobi, Solutions Architect Manager
 
+### Take Aways
+The day was pretty much a sales and pitch event for Amazon's AWS, which is actually really cool and provides a lot of fantastic services for Big Data solutions, but a lot of it wasn't applicable to our customers, but would potentially be applicable to more corporate work.
