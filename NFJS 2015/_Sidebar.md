@@ -1,4 +1,4 @@
-** NFJS 2015 ** 
+**NFJS 2015** 
 
-** Conference Sessions **
+**Conference Sessions**
 - [New Features in Java 8](New Features in Java 8)
