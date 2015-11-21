@@ -1,6 +1,7 @@
 [**HOME**](Home) > [**NFJS 2015**](NFJS 2015) > [**New Features in Java 8**](New Features in Java 8)
 
 Book: Java 8 Lambdas
+
 Book: Java SE 8 for the Really Impatient
 
 Ken Kousen
