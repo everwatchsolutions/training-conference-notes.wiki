@@ -16,3 +16,5 @@
 **Sunday**
 
 - [What's new in Spring](What's new in Spring)
+- [Next Generation Web Apps](Next Generation Web Apps)
+- [Scala For Java Developers](Scala For Java Developers)
