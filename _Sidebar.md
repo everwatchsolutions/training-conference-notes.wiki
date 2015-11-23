@@ -1,6 +1,6 @@
 Conferences
 * [[OSCON 2015]]
-* [[NFJS 2015]]
+* [NFJS 2015](NFJS 2015)
 
 ***
 
