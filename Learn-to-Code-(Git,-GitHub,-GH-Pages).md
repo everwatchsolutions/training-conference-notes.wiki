@@ -64,6 +64,7 @@ This tech session is geared toward those that want to learn software development
 1. View your updates on the internet at http://<username>.github.io/first-website/
 
 ### Extra Credit
+1. Use the wiki to teach someone else
 1. Clone another repository
 1. View someone else first-website on the internet
 1. Modify the websites look and feel by updating the CSS
