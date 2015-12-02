@@ -3,6 +3,17 @@
 **When** 10 Nov 2015  
 **Vendor** -    https://aws.amazon.com/federal/events/Big_Data_Solutions_Day/
 
+
+### Slides
+
+For those who need a recap or were unable to attend, the information presented can be found in the links below.      
+ 
+* [Big Data in the Cloud – Rahul Pathak](http://www.slideshare.net/AmazonWebServices/aws-big-data-platform)
+* [Big Data Collection Storage and Publishing – Mark Korver](http://www.slideshare.net/AmazonWebServices/data-collection-and-storage)
+* [Real Time Event Processing – Ben Snively](http://www.slideshare.net/AmazonWebServices/realtime-event-processing)
+* [HPC in the Cloud – Jeff Layton](http://www.slideshare.net/AmazonWebServices/hpc-in-the-cloud-55169361)
+* [Big Data Processing and Analytics – Jason Morris](http://www.slideshare.net/AmazonWebServices/processing-and-analytics)
+
 ### Agenda
 Time 
 Description	Speaker
@@ -73,3 +84,4 @@ Bill Jacobi, Solutions Architect Manager
 
 ### Take Aways
 The day was pretty much a sales and pitch event for Amazon's AWS, which is actually really cool and provides a lot of fantastic services for Big Data solutions, but a lot of it wasn't applicable to our customers, but would potentially be applicable to more corporate work.
+
