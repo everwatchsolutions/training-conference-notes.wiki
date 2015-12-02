@@ -7,3 +7,4 @@ Conferences
 Training
 * [[Agile Team Facilitation]]
 * [[Amazon AWS Big Data Solutions Day]]
+* [Learn-to-Code-(Git,-GitHub,-GH-Pages)]
