@@ -31,12 +31,12 @@ This tech session is geared toward those that want to learn software development
  * You should now have 2 files in your firstwebsite git repository README.md and LICENSE
 1. Clone your first-website git repository to your local machine
  * From a terminal run the following commands 
- * `git clone https://github.com/<username>/first-website.git`
+ * `git clone https://github.com/username/first-website.git`
  * `cd first-website`
  * `git help`
  * `git status`
 1. Create a gh-pages branch
- * Go to your first-website repository on GitHub https://github.com/<username>/first-website
+ * Go to your first-website repository on GitHub https://github.com/username/first-website
  * Click Settings
  * Under GitHub PAGES click Launch automatic page generator
  * Click continue to layouts
@@ -44,7 +44,7 @@ This tech session is geared toward those that want to learn software development
  * Within your first-website repository you should see two branches in the branches drop down menu "master" and "gh-pages"
  * Switch to the gh-pages branch to see the files that were create
 1. View your newly hosted website on the internet 
- * http://<username>.github.io/first-website/
+ * http://username.github.io/first-website/
 1. Update your local repository to pull down the new branch and files added to your repository
  * from a terminal run the following commands
  * `git pull`
@@ -61,7 +61,7 @@ This tech session is geared toward those that want to learn software development
  * `git add index.html`
  * `git commit -m 'updated text content'`
  * 'git push'
-1. View your updates on the internet at http://<username>.github.io/first-website/
+1. View your updates on the internet at http://username.github.io/first-website/
 
 ### Extra Credit
 1. Use the wiki to teach someone else
