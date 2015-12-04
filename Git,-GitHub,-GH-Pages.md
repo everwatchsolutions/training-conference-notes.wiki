@@ -60,7 +60,7 @@ This tech session is geared toward those that want to learn software development
  * `git status`
  * `git add index.html`
  * `git commit -m 'updated text content'`
- * 'git push'
+ * `git push`
 1. View your updates on the internet at http://username.github.io/first-website/
 
 ### Extra Credit
