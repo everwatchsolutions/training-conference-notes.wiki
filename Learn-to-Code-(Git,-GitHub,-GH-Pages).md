@@ -71,3 +71,7 @@ This tech session is geared toward those that want to learn software development
 1. Clone another git repository
 1. Submit a pull request to update a different first-website repository
 1. Create a new website off a bootstrap template http://startbootstrap.com/
+
+### Example
+* http://github.com/davehong/davehong.github.io
+* http://davehong.github.io
