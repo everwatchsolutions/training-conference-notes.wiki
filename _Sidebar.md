@@ -13,4 +13,4 @@ Training
 Learn to Code
 * [Git, GitHub GH-Pages](Git,-GitHub,-GH-Pages)
 * [Ozone Platform Developer Setup](Ozone Platform Developer Setup)
-* [SQL and Relational Databases](SQL and Relational Databases)
+* [SQL, JSON, and Databases](SQL, JSON, and Databases)
