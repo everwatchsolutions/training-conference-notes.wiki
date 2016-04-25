@@ -16,3 +16,12 @@ This Learn to Code session is geared toward those that want to learn software de
  * https://atom.io/
 
 ### Training
+1. Create a new file index.html page
+1. Add the standard HTML template to the file
+   `<html><head><title>ACES Learn To Code...</title></head><body>ACES Learn To Code</body></html>`
+1. Save the index.html file and open it in a web browser
+1.
+
+
+### Extra Credit
+
