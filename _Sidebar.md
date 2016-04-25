@@ -12,3 +12,4 @@ Training
 ***
 Learn to Code
 * [Git, GitHub GH-Pages](Git,-GitHub,-GH-Pages)
+* [Ozone Platform Developer Setup](Ozone Platform Developer Setup)
