@@ -74,3 +74,9 @@ Although not tested extensively, some have reported being successful in followin
  * `*        text=auto`
  * `*.initd  text eof=lf`
  * `*.sh     text eof=lf`
+
+### Additional Information:
+More info can be found at Ozone-Development repo on GitHub
+* https://github.com/ozone-development/ozp-documentation/wiki/Developer_Setup
+* https://github.com/ozone-development/ozp-ansible/blob/master/README.md
+* https://github.com/ozone-development/ozp-documentation/wiki
