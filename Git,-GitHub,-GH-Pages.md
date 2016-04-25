@@ -13,8 +13,7 @@ This tech session is geared toward those that want to learn software development
 1. Download and install git https://git-scm.com/downloads
 1. Create a GitHub account https://github.com/ 
 1. Download a text/HTML editor
- * Mac - http://www.sublimetext.com/2 or http://www.sublimetext.com/ or https://macromates.com/ 
- * Windows - http://www.htmlkit.com/ or http://www.sublimetext.com/2
+ * https://atom.io/
 
 ### Training
 1. Create directory to store all your git projects
