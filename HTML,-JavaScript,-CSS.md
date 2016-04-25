@@ -21,10 +21,10 @@ This Learn to Code session is geared toward those that want to learn software de
    `<html><head><title>ACES Learn To Code...</title></head><body>ACES Learn To Code</body></html>`
 1. Save the index.html file and open it in a web browser 
 
-Add HTML Elements
-link to a Style Sheet
-create javascript functions
-link to javascript function
+Add HTML Elements  
+link to a Style Sheet  
+create JavaScript functions  
+link to JavaScript function  
 Program a version of FizzBuzz
 
 
