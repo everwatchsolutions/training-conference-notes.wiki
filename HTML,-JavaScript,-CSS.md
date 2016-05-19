@@ -1,12 +1,11 @@
 # ACES Learn to Code
 ## HTML, JavaScript, CSS
 ### Details
-This Learn to Code session is geared toward those that want to learn software development by my not not where to start. At the end of this session you will:
+This Learn to Code session is geared toward those that want to learn software development but do not know where to start. At the end of this session you will:
 
 1. Learn the basics HTML objects
-1. Learn the basic features of JavaScript
+1. Learn the basic features of JavaScript and Jquery
 1. Learn the basics of CSS
-1. Create an executable JavaScript program and display it in an HTML page
 
 ### Steps to be complete prior to training
 1. Review - HTML CheatSheet - http://www.simplehtmlguide.com/cheatsheet.php
@@ -21,15 +20,25 @@ This Learn to Code session is geared toward those that want to learn software de
    `<html><head><title>ACES Learn To Code...</title></head><body>ACES Learn To Code</body></html>`
 1. Save the index.html file and open it in a web browser 
 
-### Update Your Page
-1. Add HTML Elements  
-1. Link to a Style Sheet
-  1. Style your page  
-1. Create JavaScript functions
-  1. alert("ACES Learn to Code");  
-1. Link to JavaScript function  
-1. Program a version of FizzBuzz
+### Plan
+* Create a product page for T-shirts
+   * Title
+   * Image
+   * Product Description
+   * Product Specs Table
+   * Form 
+      * Choose Color
+      * Size
+      * Quantity
+      * Order Button
+   * Product Review Section
+   * Display the user’s selection in an alert box
+   * Style the page using CSS 
 
+### Steps <hr><br>
+Once you download the starter files, the link below has steps to complete this project. 
+
+https://docs.google.com/document/d/17ht0wSV6R1pRzBQk0oovXkChMx3vOVqWRmUon-NTezI/edit?usp=sharing
 
 ### Extra Credit
-
+Write a program that prints the numbers from 1 to 100. But for multiples of three print "Fizz" instead of the number and for the multiples of five print "Buzz". For numbers that are multiples of both three and five print "FizzBuzz".
