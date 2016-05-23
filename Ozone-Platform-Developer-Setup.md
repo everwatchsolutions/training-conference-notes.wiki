@@ -16,7 +16,8 @@
 3. Install ansible if it is not installed
   * `sudo easy_install pip`
   * `sudo pip install ansible`
-3. `vagrant up`
+3. Run Vagrant up command
+  * `vagrant up`
   * the first time you run this it will take about 30 min depending on your internet connection
 4. Default mode of authentication is username and passwords
   * A list of test usernames have been added to the database and can be found here in the [README.md](https://github.com/ozone-development/ozp-ansible/blob/master/README.md#sample-users-for-basicauth)
