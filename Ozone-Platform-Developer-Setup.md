@@ -13,6 +13,9 @@
   * `git clone https://github.com/ozone-development/ozp-ansible.git`
 2. rename the vault file
   * `mv group_vars/all/vault_unencrypted.yml group_vars/all/vault.yml`  
+3. Install ansible if it is not installed
+  * `sudo easy_install pip`
+  * `sudo pip install ansible`
 3. `vagrant up`
   * the first time you run this it will take about 30 min depending on your internet connection
 4. Default mode of authentication is username and passwords
