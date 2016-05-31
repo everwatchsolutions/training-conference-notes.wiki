@@ -9,6 +9,7 @@ Learn to Code
 
 ***
 Conferences
+* [[DI2E Plugfest 2016]]
 * [[OSCON 2015]]
 * [NFJS 2015](NFJS 2015)
 * [[RWX-2015]]
