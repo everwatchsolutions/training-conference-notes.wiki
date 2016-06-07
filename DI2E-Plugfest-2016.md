@@ -17,4 +17,4 @@
 * **Codice Foundation** Codice foundation could be a good home for OZP if we get funding to provide leadership and vision.  http://codice.org/
 
 ## Talks
-Open Source - I I enjoyed the talk by Michael Menousek on from Connexta and Codice.  He had good points on "Open Development" as many government projects call themselves open source because they post source code to the internet once or twice a year but don't give anyone any insight into what they are working on. 
+**Open Source** - I enjoyed the talk by Michael Menousek on from Connexta and Codice.  He had good points on "Open Development" as many government projects call themselves open source because they post source code to the internet once or twice a year but don't give anyone any insight into what they are working on. 
