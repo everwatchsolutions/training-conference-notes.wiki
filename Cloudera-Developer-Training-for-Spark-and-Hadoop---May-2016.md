@@ -1,6 +1,7 @@
 In May of 2016 I attended Cloudera Developer Training for Spark and Hadoop training in preparation for the Cloudera CCA Spark and Hadoop Developer Certification exam. 
 
-# Course Format and Overview: Four, eight hour days, with an hour break for lunch. I was one of two in-person students and 10 virtual students. In the classroom I was given a Linux VM with pre-configured tools that I would use for the class; I was given access to the VM image for 30(?) days after the class. The format of the class each day was a group lecture with slides from the instructor with individual lab exercises at the end of each topic; lecture was usually an hour and labs 30-60 minutes. Training was provided by an very qualified and knowledgeable ExitCertified instructor that has years of experience with Hadoop, Spark and programming in different languages. 
+# Course Format and Overview: 
+Four, eight hour days, with an hour break for lunch. I was one of two in-person students and 10 virtual students. In the classroom I was given a Linux VM with pre-configured tools that I would use for the class; I was given access to the VM image for 30(?) days after the class. The format of the class each day was a group lecture with slides from the instructor with individual lab exercises at the end of each topic; lecture was usually an hour and labs 30-60 minutes. Training was provided by an very qualified and knowledgeable ExitCertified instructor that has years of experience with Hadoop, Spark and programming in different languages. 
 
 # Course content (outline from Cloudera):
 
@@ -96,7 +97,8 @@ In May of 2016 I attended Cloudera Developer Training for Spark and Hadoop train
 * Hive-on-Spark
 * Conclusion
 
-# Summary: The course content was prepared and presented well. The hands-on lab exercises provided an introductory experience with the tools in the course outline. After two weeks of studying the course material and re-completing the lab exercises, I took and passed the Cloudera CCA Spark and Hadoop Developer Certification exam. In my opinion, the class is a good introduction to the concepts behind processing big data using the Hadoop ecosystem and Spark, and provides elementary knowledge that can be improved which would allow someone to pass the CCA Spark and Hadoop Developer exam. If you'd like more information about the course or exam, please email me.
+# Summary: 
+The course content was prepared and presented well. The hands-on lab exercises provided an introductory experience with the tools in the course outline. After two weeks of studying the course material and re-completing the lab exercises, I took and passed the Cloudera CCA Spark and Hadoop Developer Certification exam. In my opinion, the class is a good introduction to the concepts behind processing big data using the Hadoop ecosystem and Spark, and provides elementary knowledge that can be improved which would allow someone to pass the CCA Spark and Hadoop Developer exam. If you'd like more information about the course or exam, please email me.
 
 Where: San Francisco, CA
 When: May 2016
