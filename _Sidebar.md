@@ -19,6 +19,6 @@ Conferences
 Training
 * [[Agile Team Facilitation]]
 * [[Amazon AWS Big Data Solutions Day]]
-
+* [[Cloudera Developer Training for Spark and Hadoop   May 2016]]
 ***
 
