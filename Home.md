@@ -13,6 +13,6 @@ ACES Learn to Code - [Code.Org](https://code.org/)
 * [Spark with Docker](https://github.com/acesinc/docker-learn-spark)
 * [Best Practices for Software Development](https://github.com/acesinc/training-conference-notes/raw/master/learn-to-code/best_practices_for_software_dev.pdf)
 
-Other Tutorials 
+Cloud Tutorials 
 * [Nifi & Storm] (https://github.com/bbende/nifi-storm-topology)
 * [Nifi Kafka & Storm] (http://hortonworks.com/hadoop-tutorial/realtime-event-processing-nifi-kafka-storm/)
