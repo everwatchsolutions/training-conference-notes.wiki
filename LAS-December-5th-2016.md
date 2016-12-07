@@ -2,9 +2,9 @@ TLDR -  500 attendees, 96% of industry funding goes to active development, next 
 
 Contacts -  Forrest Allen fdallen@ncsu.edu ,  Melody Graves mjgraves@ncsu.edu , Trey Overman hboverma@ncsu.edu
 
-**Where **NC State University
-**When **5 December 2016
-**Official **Site https://ncsu-las.org/
+**Where** NC State University  
+**When** 5 December 2016  
+**Official Site** https://ncsu-las.org/  
 
 On December 5th Tony and Travis attended the LAS symposium at North Carolina State University in Raleigh NC.  There were (according to the presenter) 500 people in attendance, this is notable as LAS was only founded in 2013. A keynote was delivered by Richard Burr (Chair of the Senate Intelligence Committee)  Roughly 10 corporate demos were available for everyone to interact with, while there were ~50 graduate and undergraduate student posters available for viewing.  This provided an opportunity to interact students and test their communication skills.
 
