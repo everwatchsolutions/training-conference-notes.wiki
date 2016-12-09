@@ -12,6 +12,7 @@ Other Tutorials
 
 ***
 Conferences
+* [[2017 Potential Conferences]]
 * [[LAS December 5th 2016]]
 * [[DI2E Plugfest 2016]]
 * [[OSCON 2015]]
