@@ -13,7 +13,7 @@ Here is a list of potential conferences people might want to attend:
 
 Here is a list of potential conferences people might want to attend, but that dates have not been announced yet for 2017:
 
-| Conference   | Location  |
+| Conference   | Past Location(s)  |
 |--------------|-----------|
 | [JSGEO](http://www.jsgeo.com) | Philadelphia, PA |
 | [AWS Global Summit](https://aws.amazon.com/summits/) | Chicago, NYC, DC, Santa Clara, Dallas, Atlanta, Boston |
