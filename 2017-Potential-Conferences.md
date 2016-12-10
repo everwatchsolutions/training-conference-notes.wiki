@@ -12,7 +12,7 @@ Here is a list of potential conferences people might want to attend:
 | [OSCON](https://conferences.oreilly.com/oscon/oscon-tx/public/register) | Austin, TX | MAY 8–9, 2017: TRAINING and TUTORIALS; MAY 10–11, 2017: CONFERENCE | $TBD|
 
 Here is a list of potential conferences people might want to attend, but that dates have not been announced yet for 2017:
-| Conference   | Last Location(s)  | 
+| Conference | Last Location(s) | 
 |--------------|-----------|
 | [JSGEO](http://www.jsgeo.com) | Philadelphia, PA |
 | [AWS Global Summit](https://aws.amazon.com/summits/) | Chicago, NYC, DC, Santa Clara, Dallas, Atlanta, Boston |
