@@ -15,6 +15,5 @@ Here is a list of potential conferences people might want to attend, but that da
 | Conference   | Last Location(s)  | 
 |--------------|-----------|
 | [JSGEO](http://www.jsgeo.com) | Philadelphia, PA |
-| [JSGEO](http://www.jsgeo.com) | Chicago, NYC, DC, Santa Clara, Dallas, Atlanta, Boston |
-
+| [AWS Global Summit](https://aws.amazon.com/summits/) | Chicago, NYC, DC, Santa Clara, Dallas, Atlanta, Boston |
 
