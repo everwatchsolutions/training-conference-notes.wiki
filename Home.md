@@ -17,3 +17,4 @@ Cloud Tutorials
 * [Nifi & Storm] (https://github.com/bbende/nifi-storm-topology)
 * [Nifi Kafka & Storm] (http://hortonworks.com/hadoop-tutorial/realtime-event-processing-nifi-kafka-storm/)
 * [Databricks Training] (Databricks-Training)
+* [Spark in the Hadoop Ecosystem] (https://www.safaribooksonline.com/library/view/using-spark-in/9781771375658/)
