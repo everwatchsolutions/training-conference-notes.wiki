@@ -10,6 +10,7 @@ Here is a list of potential conferences people might want to attend:
 | [Redhat Summit](https://www.redhat.com/en/summit/2017) | Boston, MA | May 2-4 | $TBD|
 | [Hortonworks Hadoop Expo](https://dataworkssummit.com/#/) | San Jose, CA | June 13-15 | $TBD|
 | [OSCON](https://conferences.oreilly.com/oscon/oscon-tx/public/register) | Austin, TX | MAY 8–9, 2017: TRAINING and TUTORIALS; MAY 10–11, 2017: CONFERENCE | $TBD|
+| [Devoxx](https://devoxx.us) | San Jose, CA | March 21-23 | $TBD |
 
 Here is a list of potential conferences people might want to attend, but that dates have not been announced yet for 2017:
 
