@@ -11,3 +11,6 @@ https://www.youtube.com/channel/UCxpCqO1jg-xyTB8uZo049Bw
 ### Take Aways
 
 ### Talks
+
+
+http://devopsdaysbaltimore2017.busyconf.com/schedule
