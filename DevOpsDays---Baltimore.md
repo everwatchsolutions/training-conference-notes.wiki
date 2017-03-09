@@ -12,4 +12,5 @@ Conference about Devops
 
 ### Talks
 
+Don't Mind the Gap: How to DevOps in an Airgapped world Galen Emery - https://www.youtube.com/watch?v=lD2DDLEW0o0&start=7000   
 
