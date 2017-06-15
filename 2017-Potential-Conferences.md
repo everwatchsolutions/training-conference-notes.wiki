@@ -7,7 +7,7 @@ Here is a list of potential conferences people might want to attend:
 | [SpringOnePlatform](https://springoneplatform.io/) | San Francisco, CA | Dec 4-7 | $1300 Conf only, $1900 with workshops (before June 26) |$269/nt|~$400| $3645 |
 | [QCon](https://qconsf.com) | San Francisco, CA | Nov 13-17 | $1795 Conf only, $3135 with workshops (before June 17) |$269/nt|~$400| $4880 |
 | [UberConf](https://uberconf.com) | Denver, CA | July 18-21 | $1875 Conf only, $2300 with workshops (use code nfjsusergroup75uc for $75 off) |N/A|N/A|$2300|
-| [JavaOne](https://javaone.com) | San Francisco, CA | Oct 1-5 | $1650 Conf only (before July 22) |$269/nt|~$400| $3395 |
+| [JavaOne](https://www.oracle.com/javaone/index.html) | San Francisco, CA | Oct 1-5 | $1650 Conf only (before July 22) |$269/nt|~$400| $3395 |
 
 Here is a list of potential conferences people might want to attend, but that dates have not been announced yet for 2017:
 
