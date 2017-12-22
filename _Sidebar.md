@@ -1,4 +1,5 @@
 ACES Learn to Code
+
 * [Git, GitHub GH-Pages](Git,-GitHub,-GH-Pages)
 * [Ozone Platform Developer Setup](Ozone Platform Developer Setup)
 * [HTML, JavaScript, and CSS](HTML, JavaScript, CSS)
@@ -7,11 +8,14 @@ ACES Learn to Code
 * [Best Practices for Software Development](https://github.com/acesinc/training-conference-notes/raw/master/learn-to-code/best_practices_for_software_dev.pdf)
 
 Other Tutorials 
+
 * [Nifi & Storm] (https://github.com/bbende/nifi-storm-topology)
 * [Nifi Kafka & Storm] (http://hortonworks.com/hadoop-tutorial/realtime-event-processing-nifi-kafka-storm/)
 
 ***
+
 Conferences
+
 * [[DevOpsDays---Baltimore]]
 * [[Cross-Domain-Technical-Forum]]
 * [[2017 Potential Conferences]]
@@ -20,12 +24,15 @@ Conferences
 * [[OSCON 2015]]
 * [NFJS 2015](NFJS 2015)
 * [[RWX-2015]]
+* [SpringOne-2017](SpringOne-2017)
 
 ***
 
 Training
+
 * [[Agile Team Facilitation]]
 * [[Amazon AWS Big Data Solutions Day]]
 * [[Cloudera Developer Training for Spark and Hadoop   May 2016]]
+
 ***
 
