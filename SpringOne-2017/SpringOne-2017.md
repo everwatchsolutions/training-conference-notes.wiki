@@ -12,13 +12,13 @@ I took the `What's new in Spring5` Training session on Sunday and Monday.  Here 
 Here are Notes from some of the talks that I went to:
 
 * [Keynote Day 1 Notes](Keynote)
-* [Bootiful Dev with Spring Boot and React](Bootiful-Dev-With-Spring-Boot-And_React)
- * Using Spring Boot, JHipster, React and more to build a real world application.   
+* [Bootiful Dev with Spring Boot and React](Bootiful-Dev-With-Spring-Boot-And-React)
+    * Using Spring Boot, JHipster, React and more to build a real world application.   
 * [Serverless Spring](Serverless-Spring)
 * [Spring Changes we should look at](Spring-Changes-We-Should-Look-At)
 * [Spring Security 5 - The Reactive Bits](Spring-Security-5-The-Reactive-Bits)
 * [Virtual Scrum](Virtual-Scrum)
-	* Tools and ideas on how to manage Daily Scrums when your team is not all in one location.  
+    * Tools and ideas on how to manage Daily Scrums when your team is not all in one location.  
 * [What's new in Spring Boot 2](Whats-New-In-Spring-Boot-2)
 
 ## Takeaways
