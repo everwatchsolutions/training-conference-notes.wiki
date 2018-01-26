@@ -1,4 +1,5 @@
-3 Day Course 
+Key Takeaway:
+This 3 Day Course shows us just how Amazon is taking over the world.  Cory and I took this course in downtown Denver at Denver Place January 24-26, 2018.  The instructor says this will get you about 60% to being able to pass the Associate Developer Certification.  Overall, good design is critical, so that even if you're not using all of the 2000 AWS services Amazon offers, portable lightweight well-designed code will make you're life easier when you do go AWS.
 
 Day 1: Foundations of AWS
 Foundations
@@ -16,114 +17,102 @@ Day 3:
 DAY 1
 
 Best practices for developing Cloud apps
-Have a loosely coupled design
-Architect for resiliency
-Design for failure
-Log metrics
-Monitor performance
-Implement strong DEVOPS model
-Be aware of security and regulatory restrictions
-Add security to every layer
-
-
-
+* Have a loosely coupled design
+* Architect for resiliency
+* Design for failure
+* Log metrics
+* Monitor performance
+* Implement strong DEVOPS model
+* Be aware of security and regulatory restrictions
+* Add security to every layer
 
 Data
-
-
 Application
-Customer Owned
 Guest OS
-AWS Owned 
+^Customer Owned
+>AWS Owned 
 Hypervisor
-
-
 Network
-
-
 Physical
 
 IAM Identity and Access Management
-ARN Aws resource name
+ARN Aws Resource Name
 
 Data stores
-S3 simple storage service
-store and retrieve
-scalable, reliable, fast, secure
-3 hours downtime per year 
-price based on storage
+* S3 simple storage service
+* store and retrieve
+* scalable, reliable, fast, secure
+* 3 hours downtime per year 
+* price based on storage
 
 Glacier (think deep freezer storage)
-Archived data, unlimited 
-Low cost, Pay as you pull  it out
+* Archived data, unlimited 
+* Low cost, Pay as you pull  it out
 
 DynamoDB the nosql database
-Document and key value pair store
-Cost based on size and performance
+* Document and key value pair store
+* Cost based on size and performance
 
 Elasticache 
-In mem cache
+* In mem cache
 
 RDS
-Relational
-AWScovers backup and patching
+* Relational
+* AWS covers backup and patching
 
 Redshift
-Warehousing pedabytes of data
+* Warehousing pedabytes of data
 
 CAP theory: sacrifice one for another
-Consistency
-Availability
-Partition tolerance
+**C**onsistency
+**A**vailability
+**P**artition tolerance
 AWS data stores consistency decreased as availability increased
 
 Exponential back off
-Allowing a exponential amount of time to recover depending on number resources
+* Allowing a exponential amount of time to recover depending on number resources
 
 AWS allows for auto scaling
-Fixed and percentage, up and down
+* Fixed and percentage, up and down
 
 DAY 2
 
 Event driven development 
 
 Kinesis
-Streams/event channel
-Writes 1000 rec/sec 1MB/SEC
-Reads 5TPS, 2 MB/sec
-1Mb blob max per
+* Streams/event channel
+* Writes 1000 rec/sec 1MB/SEC
+* Reads 5TPS, 2 MB/sec
+* 1Mb blob max per
 Add Firehose to dump data to stores
 
 Orchestration SWF
-Step functions now preferred to manage workflow SWF
-Consider state machines
-Edge transitions set the cost; Pay per transition
-States are task, Choice, parallel, fail, success, wait
+S* tep functions now preferred to manage workflow SWF
+* Consider state machines
+* Edge transitions set the cost; Pay per transition
+* States are task, choice, parallel, fail, success, wait
 
 SNS simple notification service
-Pub/sub, topic,fast as simple
-256KB max msg
+* Pub/sub, topic, fast and simple
+* 256KB max msg
 
 SQS simple queue service
-Persisted, not FIFO by default, guaranteed delivery
-Cost-based on millions of messages equals cents
-Fifo is 300 messages per second
-Up to 256 kilobytes Max per message
-Based on polling 0 to 20 seconds
-SNS + SQS = Fan-out pattern
+* Persisted, not FIFO by default, guaranteed delivery
+* Cost-based on millions of messages equals cents
+* Fifo is 300 messages per second
+* Up to 256 kilobytes Max per message
+* Based on polling 0 to 20 seconds
+* SNS + SQS = Fan-out pattern
 
 Lambda
-Compute service
-Good for small process
-Doesn't require ec2 instance
-Serverless app
+C* ompute service
+* Good for small process
+* Doesn't require ec2 instance
+* Serverless app
 Use XRAY for debugging
 
-
 AWS resources
-
 https://console.aws.amazon.com
-
 
 Solutions
 https://us-west-2-aws-training.s3.amazonaws.com/awsu-ilt/AWS-100-DEV/v2.3/binaries/studentMaterials/fullCodeForAllLabs.html
