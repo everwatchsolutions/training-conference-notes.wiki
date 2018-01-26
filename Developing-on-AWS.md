@@ -1,5 +1,5 @@
 Key Takeaway:
-This 3 Day Course shows us just how Amazon is taking over the world.  Cory and I took this course in downtown Denver at Denver Place January 24-26, 2018.  The instructor says this will get you about 60% to being able to pass the Associate Developer Certification.  Overall, good design is critical, so that even if you're not using all of the 2000 AWS services Amazon offers, portable lightweight well-designed code will make you're life easier when you do go AWS.
+This 3 Day Course shows us just how Amazon is taking over the world.  Cory and I took this course in downtown Denver at Denver Place, January 24-26, 2018.  The instructor says this will get you about 60% to being able to pass the Associate Developer Certification.  Overall, good design is critical, so that even if you're not using all of the 4000 AWS services Amazon offers, portable lightweight well-designed code will make you're life easier when you do go AWS.
 
 Day 1: Foundations of AWS
 Foundations
