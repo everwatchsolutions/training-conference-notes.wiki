@@ -1,18 +1,26 @@
 Key Takeaway:
 This 3 Day Course shows us just how Amazon is taking over the world.  Cory and I took this course in downtown Denver at Denver Place, January 24-26, 2018.  The instructor says this will get you about 60% to being able to pass the Associate Developer Certification.  Overall, good design is critical, so that even if you're not using all of the 4000 AWS services Amazon offers, portable lightweight well-designed code will make you're life easier when you do go AWS.
 
-Day 1: Foundations of AWS
-Foundations
-Choosing your data store
-S3
-Dynamo DB
-Day 2: Event-driven development
-Kinesis streams
-SWF/Step functions
-SQS & SNS
-Lambda
-Day 3: 
+Agenda 
 
+Day 1: Foundations of AWS
+
+* Foundations
+* Choosing your data store
+* S3
+* DynamoDB
+
+Day 2: Event-driven development
+* Kinesis streams
+* SWF/Step functions
+* SQS & SNS
+* Lambda
+
+Day 3: 
+* Security
+* Elasticache
+
+Highlights 
 
 DAY 1
 
@@ -26,17 +34,28 @@ Best practices for developing Cloud apps
 * Be aware of security and regulatory restrictions
 * Add security to every layer
 
+
+Layers
+
 Data
+
 Application
+
 Guest OS
+
 ^Customer Owned
+
 >AWS Owned 
+
 Hypervisor
+
 Network
+
 Physical
 
 IAM Identity and Access Management
-ARN Aws Resource Name
+
+ARN AWS Resource Name
 
 Data stores
 * S3 simple storage service
@@ -64,9 +83,11 @@ Redshift
 * Warehousing pedabytes of data
 
 CAP theory: sacrifice one for another
-**C**onsistency
-**A**vailability
-**P**artition tolerance
+
+* **C**onsistency
+* **A**vailability
+* **P**artition-tolerance
+
 AWS data stores consistency decreased as availability increased
 
 Exponential back off
@@ -87,7 +108,7 @@ Kinesis
 Add Firehose to dump data to stores
 
 Orchestration SWF
-S* tep functions now preferred to manage workflow SWF
+* Step functions now preferred to manage workflow SWF
 * Consider state machines
 * Edge transitions set the cost; Pay per transition
 * States are task, choice, parallel, fail, success, wait
@@ -95,6 +116,7 @@ S* tep functions now preferred to manage workflow SWF
 SNS simple notification service
 * Pub/sub, topic, fast and simple
 * 256KB max msg
+* One to many
 
 SQS simple queue service
 * Persisted, not FIFO by default, guaranteed delivery
@@ -102,18 +124,40 @@ SQS simple queue service
 * Fifo is 300 messages per second
 * Up to 256 kilobytes Max per message
 * Based on polling 0 to 20 seconds
-* SNS + SQS = Fan-out pattern
+* One to one
+
+SNS + SQS = Fan-out pattern
 
 Lambda
-C* ompute service
+* Compute service
 * Good for small process
 * Doesn't require ec2 instance
 * Serverless app
+
 Use XRAY for debugging
 
+Use Serverless Application repo for shared Lambdas
+
+DAY 3
+
+Use DevSecOps
+* DevOps with Security at each level
+
+3 things to do when you get root account
+* Become IAM admin
+* Remove root key
+* Turn on Multi-factor Auth
+
+Use IAM Simulator to test policies
+
+Use Cognito for mobile ID management
+
+
 AWS resources
+
 https://console.aws.amazon.com
 
 Solutions
+
 https://us-west-2-aws-training.s3.amazonaws.com/awsu-ilt/AWS-100-DEV/v2.3/binaries/studentMaterials/fullCodeForAllLabs.html
 
