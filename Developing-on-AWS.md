@@ -19,6 +19,7 @@ Day 2: Event-driven development
 Day 3: 
 * Security
 * Elasticache
+* Automatic deployments
 
 Highlights 
 
