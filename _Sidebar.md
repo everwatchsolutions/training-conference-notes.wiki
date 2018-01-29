@@ -9,8 +9,8 @@ ACES Learn to Code
 
 Other Tutorials 
 
-* [Nifi & Storm] (https://github.com/bbende/nifi-storm-topology)
-* [Nifi Kafka & Storm] (http://hortonworks.com/hadoop-tutorial/realtime-event-processing-nifi-kafka-storm/)
+* [Nifi & Storm](https://github.com/bbende/nifi-storm-topology)
+* [Nifi Kafka & Storm](http://hortonworks.com/hadoop-tutorial/realtime-event-processing-nifi-kafka-storm/)
 
 ***
 
