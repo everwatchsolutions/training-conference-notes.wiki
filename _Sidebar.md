@@ -1,8 +1,8 @@
 ACES Learn to Code
 
 * [Git, GitHub GH-Pages](Git,-GitHub,-GH-Pages)
-* [Ozone Platform Developer Setup](Ozone Platform Developer Setup)
-* [HTML, JavaScript, and CSS](HTML, JavaScript, CSS)
+* [[Ozone Platform Developer Setup]]
+* [[HTML, JavaScript, CSS]]
 * [Tomcat Web Server Setup](Tomcat-Server-Setup)
 * [Spark with Docker](https://github.com/acesinc/docker-learn-spark)
 * [Best Practices for Software Development](https://github.com/acesinc/training-conference-notes/raw/master/learn-to-code/best_practices_for_software_dev.pdf)
@@ -22,7 +22,7 @@ Conferences
 * [[LAS December 5th 2016]]
 * [[DI2E Plugfest 2016]]
 * [[OSCON 2015]]
-* [NFJS 2015](NFJS 2015)
+* [[NFJS 2015]]
 * [[RWX-2015]]
 * [SpringOne-2017](SpringOne-2017)
 
