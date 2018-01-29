@@ -1,29 +1,29 @@
-Key Takeaway:
+# Key Takeaway
 This 3 Day Course shows us just how Amazon is taking over the world.  Cory and I took this course in downtown Denver at Denver Place, January 24-26, 2018.  The instructor says this will get you about 60% to being able to pass the Associate Developer Certification.  Overall, good design is critical, so that even if you're not using all of the 4000 AWS services Amazon offers, portable lightweight well-designed code will make you're life easier when you do go AWS.
 
-Agenda 
+# Agenda 
 
-Day 1: Foundations of AWS
+## Day 1: Foundations of AWS
 
 * Foundations
 * Choosing your data store
 * S3
 * DynamoDB
 
-Day 2: Event-driven development
+## Day 2: Event-driven development
 * Kinesis streams
 * SWF/Step functions
 * SQS & SNS
 * Lambda
 
-Day 3: 
+## Day 3: 
 * Security
 * Elasticache
 * Automatic deployments
 
-Highlights 
+# Highlights 
 
-DAY 1
+## DAY 1
 
 Best practices for developing Cloud apps
 * Have a loosely coupled design
@@ -36,7 +36,7 @@ Best practices for developing Cloud apps
 * Add security to every layer
 
 
-Layers
+_Layers_
 
 Data
 
@@ -97,7 +97,7 @@ Exponential back off
 AWS allows for auto scaling
 * Fixed and percentage, up and down
 
-DAY 2
+## DAY 2
 
 Event driven development 
 
@@ -139,7 +139,7 @@ Use XRAY for debugging
 
 Use Serverless Application repo for shared Lambdas
 
-DAY 3
+## DAY 3
 
 Use DevSecOps
 * DevOps with Security at each level
@@ -155,11 +155,25 @@ Use Cognito for mobile ID management
 
 Use Beanstalk and CloudFormation for automatic (and fast!) deployments
 
-AWS resources
+# AWS resources
 
 https://console.aws.amazon.com
+
+https://run.qwiklabs.com
 
 https://d1.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
 
 https://us-west-2-aws-training.s3.amazonaws.com/awsu-ilt/AWS-100-DEV/v2.3/binaries/studentMaterials/fullCodeForAllLabs.html
+
+cloudcraft.co
+
+# Next Up for Certification
+
+* _Associate renewable every 2 years_
+* _Professional renewable every 4 years_
+
+1. Read "Well Architected White Paper"
+1. Run through developer training on qwiklabs
+1. Pay $20 for practice exam
+
 
