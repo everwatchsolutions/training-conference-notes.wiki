@@ -152,12 +152,13 @@ Use IAM Simulator to test policies
 
 Use Cognito for mobile ID management
 
+Use Beanstalk and CloudFormation for automatic (and fast!) deployments
 
 AWS resources
 
 https://console.aws.amazon.com
 
-Solutions
+https://d1.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
 
 https://us-west-2-aws-training.s3.amazonaws.com/awsu-ilt/AWS-100-DEV/v2.3/binaries/studentMaterials/fullCodeForAllLabs.html
 
