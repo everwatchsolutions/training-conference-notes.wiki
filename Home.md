@@ -19,3 +19,4 @@ Cloud Tutorials
 * [Databricks Training](Databricks-Training)
 * [Spark in the Hadoop Ecosystem](https://www.safaribooksonline.com/library/view/using-spark-in/9781771375658/)
 * [AWS White Paper and AWS resources](https://d1.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf)
+* [AWS Tutorials](https://run.qwiklabs.com)
