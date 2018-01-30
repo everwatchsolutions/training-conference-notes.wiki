@@ -73,7 +73,7 @@ DynamoDB the nosql database
 * Document and key value pair store
 * Cost based on size and performance
 
-Elasticache 
+ElastiCache 
 * In mem cache
 
 RDS
@@ -81,7 +81,7 @@ RDS
 * AWS covers backup and patching
 
 Redshift
-* Warehousing pedabytes of data
+* Warehousing petabytes of data
 
 CAP theory: sacrifice one for another
 
