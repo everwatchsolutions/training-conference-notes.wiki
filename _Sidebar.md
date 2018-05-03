@@ -17,6 +17,7 @@ Other Tutorials
 Conferences
 
 * [[2018 - DevOps Days Baltimore]]
+* [[2018 DevOps Days Baltimore, Part 2]]
 * [[DevOpsDays---Baltimore]]
 * [[Cross-Domain-Technical-Forum]]
 * [[2017 Potential Conferences]]
