@@ -81,7 +81,7 @@ server {
 
 6. Cd to the newly created sites-enabled directory. 
 
-  `cd /usr/local/etc/nginx/sites-enabled`
+   `cd /usr/local/etc/nginx/sites-enabled`
 
 7. `ln -s ../sites-available/default.conf`
 
@@ -91,9 +91,9 @@ server {
 
 1. Add the following line to the bottom /usr/local/etc/nginx/nginx.conf under `include servers/*;`
 
-  `include /usr/local/etc/nginx/sites-enabled/*;`
+   `include /usr/local/etc/nginx/sites-enabled/*;`
 
 2. `sudo nginx` ⇒ Start nginx server
 
-3. Go to localhost with your browser to see your app running on default port 80.
+3. Go to localhost with your browser to see your app running on default port 80!!!
 
