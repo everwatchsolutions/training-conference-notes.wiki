@@ -83,7 +83,7 @@ server {
 
    `cd /usr/local/etc/nginx/sites-enabled`
 
-7. `ln -s ../sites-available/default.conf`
+7. `ln -s ../sites-available/default.conf` => Create a symbolic link from the sites-enabled folder to the default config file you just created in the sites-available directory.
 
 
 
