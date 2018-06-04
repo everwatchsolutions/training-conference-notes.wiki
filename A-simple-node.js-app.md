@@ -1,8 +1,8 @@
 # Hello World - Node.js
 
-This tutorial is written specifically for OSX.
+* This tutorial is written specifically for OSX.
 
-Follow this tutorial to learn how to setup a basic node app on port 3000 as well as a reverse proxy through nginx.
+* Follow this tutorial to learn how to setup a basic node app on port 3000 as well as a reverse proxy through nginx.
 
 ## Install & setup node.
 
