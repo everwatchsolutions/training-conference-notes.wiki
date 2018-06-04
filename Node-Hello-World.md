@@ -65,7 +65,7 @@ app.listen(3000, function () {
 1. `mkdir -p /usr/local/etc/nginx/sites-{enabled,available}`
 2. `cd sites-available`
 3. `touch default.conf`
-4. Open default.conf with your favorite text editor and add the following lines of code.
+4. Open default.conf with your favorite text editor and add & save the following lines of code.
 ```
 server {
     listen 80;
