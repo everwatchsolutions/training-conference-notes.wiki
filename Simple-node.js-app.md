@@ -2,6 +2,8 @@
 
 This tutorial is written specifically for OSX.
 
+Follow this tutorial to learn how to setup a basic node app on port 3000 as well as a reverse proxy through nginx.
+
 ## Install & setup node.
 
 1. Go to https://nodejs.org/en/ ⇒ Download & Install latest latest version of Node.js (Version 8.11.2)
