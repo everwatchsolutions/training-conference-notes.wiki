@@ -4,6 +4,7 @@ ACES Learn to Code
 * [[Ozone Platform Developer Setup]]
 * [[HTML, JavaScript, CSS]]
 * [Tomcat Web Server Setup](Tomcat-Server-Setup)
+* [A Simple Node.js App](Node-Hello-World)
 * [Spark with Docker](https://github.com/acesinc/docker-learn-spark)
 * [Best Practices for Software Development](https://github.com/acesinc/training-conference-notes/raw/master/learn-to-code/best_practices_for_software_dev.pdf)
 
