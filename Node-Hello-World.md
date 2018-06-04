@@ -6,7 +6,7 @@
 
 ## Install & setup node.
 
-1. Go to https://nodejs.org/en/ ⇒ Download & Install latest latest version of Node.js (Version 8.11.2)
+1. Go to https://nodejs.org/en/ ⇒ Download & Install latest latest version of Node.js (Version 8.11.2 when this tutorial was uploaded)
 
 ## Create your first Node.js application.
 
