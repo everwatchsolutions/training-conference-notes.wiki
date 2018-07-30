@@ -23,4 +23,5 @@ Here are Notes from some of the talks that I went to:
 * [Building your own Cryptocurrency](Building-your-own-Cryptocurrency) - Or why you don't need a blockchain
 * [Best Practices for Corss Platform Desktop Apps](Best-Practices-for-Cross-Platform-Desktop-Apps)
 * [GalecinoCar Self Driving Car](GalecinoCar-Self-Driving-Car)
-
+* [Coding a basic blockchain](Coding-a-Basic-Blockchain)
+* 
