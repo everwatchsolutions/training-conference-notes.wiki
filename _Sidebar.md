@@ -28,6 +28,7 @@ Conferences
 * [[RWX-2015]]
 * [SpringOne-2017](SpringOne-2017)
 * [OSCON-2018](OSCON-2018)
+* [[DinosaurJS 2018]]
 
 ***
 
