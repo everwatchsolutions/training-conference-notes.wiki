@@ -16,8 +16,9 @@ I don't want to break down all the information by talk because this conference h
 * write functional components (I need to look more into this, but it takes all the state information and declaration out of react components.  I've never done it, but if it's a cleaner way to write, I'm down to try)
 * element.getBoundingClientRect() (returns the location of an element on a page)
 
-#Slides
+# Slides
 * https://sapegin.github.io/slides/inconsistent-styles-full/ (this is the slide deck for the case to stop writing CSS and do everything in components instead) 
+* https://t.co/IEVKqY2qaa Babel blade, graphql on steroids
 
 # Interesting thoughts
 * many of the presenters used ligature fonts in their IDE's.  I had never seen, or paid attention to this, but it seemed to make the code more readable, however, it made it very confusing to follow along since I was unfamiliar
