@@ -37,12 +37,19 @@ Building the Unbreakable Continuous Delivery Pipeline: Put Your Concourse on Aut
 
 Apache Geode Summit:  There were several presentations, but apparently only a few sets of slides have been released. I did not have any background to Apache Geode and did not know what it was.  It apparently is a data grid and this is the open source version of Gemfire. This technology-set is apparently what the big companies use to do more of a planet-scale solution. A bit of the later presentations went over my head, so I left a half hour early and later focused on the conference opening by visiting the different companies' booths and asking questions. Some of these Geode presentations may have been given on other days, but I wanted to provide as many as possible.
 https://content.pivotal.io/slides/building-data-environments-for-production-microservices-with-geode-2
+
 https://content.pivotal.io/springone-platform-2018/event-driven-architectures-with-apache-geode-and-spring-integration-2
+
 https://content.pivotal.io/springone-platform-2018/geode-much-more-than-a-cache
+
 https://content.pivotal.io/springone-platform-2018/geode-on-virtualized-infrastructure-how-to-succeed-with-geode-on-vsphere-public-clouds
+
 https://content.pivotal.io/springone-platform-2018/design-patterns-facilitated-by-geodes-wan-distribution
+
 https://content.pivotal.io/springone-platform-2018/apache-geode-panel
+
 https://content.pivotal.io/springone-platform-2018/geode-performance-architecture-for-the-agile-enterprise-using-cloud-native-apis
+
 https://content.pivotal.io/springone-platform-2018/building-data-environments-for-production-microservices-with-geode
 
 
