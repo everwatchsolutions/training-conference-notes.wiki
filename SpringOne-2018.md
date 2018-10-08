@@ -9,7 +9,7 @@ This conference made some important Java announcements for the short and long-te
 
 Take Aways
 
-The JDK 11 was released the week of this conference. A topic during one of the morning sessions gave some announcement on JDK 11 vs JDK 8. A session gave some more details later in the day and code samples of Java 11.  Java 11 with some of its changes may appear a little like Scala when setting a variable or remind a JavaScript developer similarly of how he sets a variable as you.  JDK 8 is a long-term release and will continue to be supported by Oracle w/ updates until 2023.  JDK 11 is also a long-term release and will also get support until 2023.  There will be incremental short-term releases after JDK 11. Oracle apparently won't continue to contribute to the JDK after another year or so.  Pivotal, Azul, and Microsoft are examples of companies that will contribute to the JDK.  
+The JDK 11 was released the week of this conference. A topic during one of the morning sessions gave some announcement on JDK 11 vs JDK 8. A session gave some more details later in the day and code samples of Java 11.  Java 11 with some of its changes may appear a little like Scala when setting a variable or remind a JavaScript developer similarly of how he sets a variable as you.  JDK 8 is a long-term release and will continue to be supported by Oracle w/ updates until 2023.  JDK 11 is also a long-term release and will also get support until 2023.  There will be incremental short-term releases after JDK 11. Oracle apparently won't continue to contribute to the JDK after another year or so.  Pivotal, Azul, and Microsoft are examples of companies that will contribute to the JDK. That can leave one wondering whether the JavaOne conference will be eventually unintentionally cannibalized into the SpringOne conference.
 
 Mongo 4 and Spring Data have a great relationship. Developers from both companies were there for a presentation.  Transactions will be available in MongDB 4! Why is this a big deal? For smaller software deliveries like my current project, the last argument on keeping traditional relational databases has been transactions.  This argument now goes away.
 
@@ -65,3 +65,10 @@ https://content.pivotal.io/springone-platform-2018/spring-boot-2-0-web-applicati
 
 Next Generation MongoDB: Sessions, Streams, Transactions
 https://content.pivotal.io/springone-platform-2018/next-generation-mongodb-sessions-streams-transactions
+
+Demystifying SAML Using Spring Security
+https://content.pivotal.io/springone-platform-2018/demystifying-saml-using-spring-security-2
+
+Living on the Edge with Spring Cloud Gateway
+https://content.pivotal.io/springone-platform-2018/living-on-the-edge-with-spring-cloud-gateway
+
