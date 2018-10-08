@@ -1,5 +1,6 @@
 Where- National Harbor, MD
 When 24 - 27 September 2018
+
 Official Site - https://content.pivotal.io/springone-platform-2018?utm_source=pivotal-newsletter&utm_medium=email-link&utm_campaign=external-newsletter&mkt_tok=eyJpIjoiWldWbFpHWTFPR1UyTlRGbSIsInQiOiJ2ZVJBNCtcL2ZsclhTY2NBS0UwblwvbitxNCtRYnY4T2hZQ0NhbkF4TFwvblRtT3lucnhcL285STNuYmFDbDZIWkl0K2gzYzFsbDl2TGhXNWVuOFFRdnNcL0xvTXQ0THNiZm5HZ0pEUzlSNWEycW9oa0d0M1ViNnV0emplSml2aW1kUG1uIn0%3D
 
 Summary
@@ -18,6 +19,8 @@ There were themes of scalability throughout this conference. My understanding of
 
 What do companies like T-Mobile use when they need to scale for their data source? This was a scaling sub-theme. Well, I spoke to someone at T-Moble and they use Apache Geode of which the professional version is Gemfire, which of course Pivotal makes. The Geode discusions were held on the first day.  For the most part, Apache Geode is a data grid more or less and is about the 3rd most active project on Apache.
 
+Finally, getting up to speed on the latest Spring Boot 2.0 and Spring Cloud Data flow was also a lingering them from some of the presentations I attended.
+
 Talks
 Day 1 some free vendor training and Apache Geode Summit:  https://content.pivotal.io/blog/springone-platform-2018-day-1-recap
 Day 2 morning session: https://content.pivotal.io/blog/springone-platform-2018-day-2-recap
@@ -28,7 +31,22 @@ Favorite morning session talk, Day 3, Making Ship Happen:  This was the presenta
 
 Building the Unbreakable Continuous Delivery Pipeline: Put Your Concourse on Auto-Pilot with Dynatrace: This was a vendor focused interactive training that left me in the dust. There were no slides, but mere chaos. The room was packed w/ no place to sit. I was not able to understand this presentation.
 
-Apache Geode Summit:  There were several presentations, but apparently only one set of slides has been released. I did not have any background to Apache Geode and did not know what it was.  It apparently is a data grid and this is the open source version of Gemfire. This technology-set is apparently what the big companies use to do more of a planet-scale solution. A bit of the later presentations went over my head, so I left a half hour early and later focused on the conference opening by visiting the different companys' booths and asking questions.
+Apache Geode Summit:  There were several presentations, but apparently only a few sets of slides have been released. I did not have any background to Apache Geode and did not know what it was.  It apparently is a data grid and this is the open source version of Gemfire. This technology-set is apparently what the big companies use to do more of a planet-scale solution. A bit of the later presentations went over my head, so I left a half hour early and later focused on the conference opening by visiting the different companies' booths and asking questions. Some of these Geode presentations may have been given on other days, but I wanted to provide as many as possible.
 https://content.pivotal.io/slides/building-data-environments-for-production-microservices-with-geode-2
+https://content.pivotal.io/springone-platform-2018/event-driven-architectures-with-apache-geode-and-spring-integration-2
+https://content.pivotal.io/springone-platform-2018/geode-much-more-than-a-cache
+https://content.pivotal.io/springone-platform-2018/geode-on-virtualized-infrastructure-how-to-succeed-with-geode-on-vsphere-public-clouds
+https://content.pivotal.io/springone-platform-2018/design-patterns-facilitated-by-geodes-wan-distribution
+https://content.pivotal.io/springone-platform-2018/apache-geode-panel
+https://content.pivotal.io/springone-platform-2018/geode-performance-architecture-for-the-agile-enterprise-using-cloud-native-apis
+https://content.pivotal.io/springone-platform-2018/building-data-environments-for-production-microservices-with-geode
 
-TODO
+
+JDK 9, 10, 11 and Beyond: Delivering New Feature in the JDK
+https://content.pivotal.io/springone-platform-2018/jdk-9-10-11-and-beyond-delivering-new-feature-in-the-jdk
+
+Spring Framework 5.1 on JDK 8 & 11
+https://content.pivotal.io/springone-platform-2018/spring-framework-5-1-on-jdk-8-11
+
+A Tale of Two Frameworks: Spring Cloud and Istio
+https://content.pivotal.io/springone-platform-2018/a-tale-of-two-frameworks-spring-cloud-and-istio
