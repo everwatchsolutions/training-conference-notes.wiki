@@ -25,8 +25,11 @@ Finally, getting up to speed on the latest Spring Boot 2.0 and Spring Cloud Data
 Day 1, some free vendor training and Apache Geode Summit:  https://content.pivotal.io/blog/springone-platform-2018-day-1-recap
 
 Day 2 morning session: https://content.pivotal.io/blog/springone-platform-2018-day-2-recap
+
 Day 3 morning session: https://content.pivotal.io/blog/springone-platform-2018-day-3-recap
+
 Day 4 morning session: https://content.pivotal.io/blog/springone-platform-2018-day-4-recap
+
 
 Favorite morning session talk, Day 3, Making Ship Happen:  This was the presentation of the day that caused the most discussion and interest afterwards.  The Air Force apparently has a contract that we should look in on called Kessel Run.  Their symbol is even a millenium falcon from Star Wars, with the initials "KR". The idea is that this Air Force officer is sort of sneaking in excellent software into the military. This presentation mentioned how high ranking DoD officials say that the DoD doesn't acquire software all that efficiently. This presentation then went into how often Kessel-Run deploys software.  This may have been excellent power-point engineering as it was never explained what kind of software problems and what functionality Kessel-Run is trying to deliver.  Nevertheless, these speakers were so enthusiastic that I wanted to find out more.
 
@@ -49,14 +52,14 @@ This presentation followed up on some announcements that were made in the mornin
 
 Spring Framework 5.1 on JDK 8 & 11
 https://content.pivotal.io/springone-platform-2018/spring-framework-5-1-on-jdk-8-11
-This presentation went into detail of the context of the relationship w/ the upcoming JDK 11 and Spring Framework 5.1. It tried to hint at latest developments and enhancements for 5.1 as a result of JDK 11. Java 11 introduces new types, so these changes cascaded into Framework.  Framework will have bean streams and GC optimizations as well as improved start-up times. They seem to hint that the Framework API has changed a bit as a result of JDK 11.
+This presentation went into detail of the context of the relationship w/ the upcoming JDK 11 and Spring Framework 5.1. It tried to hint at latest developments and enhancements for 5.1 as a result of JDK 11. Java 11 introduces new types, so these changes cascaded into Framework.  Framework will have bean streams and GC optimizations as well as improved start-up times. They seem to hint that the Framework API has changed a bit as a result of JDK 11. This encouraged you to learn a little more about a language called Kotlin as there will be Kotlin extensions in Framework 5. Framework 5 will lock-down nullability a bit more via annotations.
 
 A Tale of Two Frameworks: Spring Cloud and Istio
 https://content.pivotal.io/springone-platform-2018/a-tale-of-two-frameworks-spring-cloud-and-istio
 
 Upgrading to Spring Boot 2.0
 https://content.pivotal.io/springone-platform-2018/upgrading-to-spring-boot-2-0
-This presentation is one I'll be reviewing again to upgrade to Spring Boot 2.0. It tries to walk you through on what you need to know as a developer to get you to upgrade.
+This presentation is one I'll be reviewing again to upgrade to Spring Boot 2.0 as it was extremely interactive. It tries to walk you through on what you need to know as a developer to get you to upgrade to Spring boot 2.0. I found it helpful, but it's one to certainly review again.
 
 Securing Microservices in Hybrid Cloud
 https://content.pivotal.io/springone-platform-2018/securing-microservices-in-hybrid-cloud
