@@ -15,7 +15,7 @@ Mongo 4 and Spring Data have a great relationship. Developers from both companie
 
 There were themes of expedient software delivery cycles w/ usage of DevOps to facilitate scalability.
 
-There were themes of scalability throughout this conference. My understanding of when to use SpringOne and then a Kubernetes related technology w/ Docker images is better now as a result of my attendence of this conference and by asking questions later.
+There were themes of scalability throughout this conference. My understanding of when to use Spring Cloud Gateway and then a Kubernetes related technology w/ Docker images is better now as a result of my attendence of this conference and by asking questions later.
 
 What do companies like T-Mobile use when they need to scale for their data source? This was a scaling sub-theme. Well, I spoke to someone at T-Moble and they use Apache Geode of which the professional version is Gemfire, which of course Pivotal makes. The Geode discusions were held on the first day.  For the most part, Apache Geode is a data grid more or less and is about the 3rd most active project on Apache.
 
@@ -50,3 +50,18 @@ https://content.pivotal.io/springone-platform-2018/spring-framework-5-1-on-jdk-8
 
 A Tale of Two Frameworks: Spring Cloud and Istio
 https://content.pivotal.io/springone-platform-2018/a-tale-of-two-frameworks-spring-cloud-and-istio
+
+Upgrading to Spring Boot 2.0
+https://content.pivotal.io/springone-platform-2018/upgrading-to-spring-boot-2-0
+
+Securing Microservices in Hybrid Cloud
+https://content.pivotal.io/springone-platform-2018/securing-microservices-in-hybrid-cloud
+
+Mastering Spring Boot's Actuator
+https://content.pivotal.io/springone-platform-2018/mastering-spring-boots-actuator
+
+Spring Boot 2.0 Web Applications
+https://content.pivotal.io/springone-platform-2018/spring-boot-2-0-web-applications-2
+
+Next Generation MongoDB: Sessions, Streams, Transactions
+https://content.pivotal.io/springone-platform-2018/next-generation-mongodb-sessions-streams-transactions
