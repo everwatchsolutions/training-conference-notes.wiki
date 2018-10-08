@@ -22,7 +22,8 @@ What do companies like T-Mobile use when they need to scale for their data sourc
 Finally, getting up to speed on the latest Spring Boot 2.0 and Spring Cloud Data flow was also a lingering them from some of the presentations I attended.
 
 # Talks
-Day 1 some free vendor training and Apache Geode Summit:  https://content.pivotal.io/blog/springone-platform-2018-day-1-recap
+Day 1, some free vendor training and Apache Geode Summit:  https://content.pivotal.io/blog/springone-platform-2018-day-1-recap
+
 Day 2 morning session: https://content.pivotal.io/blog/springone-platform-2018-day-2-recap
 Day 3 morning session: https://content.pivotal.io/blog/springone-platform-2018-day-3-recap
 Day 4 morning session: https://content.pivotal.io/blog/springone-platform-2018-day-4-recap
@@ -48,7 +49,7 @@ This presentation followed up on some announcements that were made in the mornin
 
 Spring Framework 5.1 on JDK 8 & 11
 https://content.pivotal.io/springone-platform-2018/spring-framework-5-1-on-jdk-8-11
-This presentation went into detail of the context of the relationship w/ the upcoming JDK 11 and Spring Framework 5.1. It tried to hint at latest developments and enhancements for 5.1 as a result of JDK 11. Java 11 introduces new types, so these changes cascaded into Framework.  Framework will have bean streams and GC optimizations as well as improved start-up times.
+This presentation went into detail of the context of the relationship w/ the upcoming JDK 11 and Spring Framework 5.1. It tried to hint at latest developments and enhancements for 5.1 as a result of JDK 11. Java 11 introduces new types, so these changes cascaded into Framework.  Framework will have bean streams and GC optimizations as well as improved start-up times. They seem to hint that the Framework API has changed a bit as a result of JDK 11.
 
 A Tale of Two Frameworks: Spring Cloud and Istio
 https://content.pivotal.io/springone-platform-2018/a-tale-of-two-frameworks-spring-cloud-and-istio
