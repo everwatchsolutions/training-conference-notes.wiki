@@ -3,11 +3,11 @@ When 24 - 27 September 2018
 
 Official Site - https://content.pivotal.io/springone-platform-2018?utm_source=pivotal-newsletter&utm_medium=email-link&utm_campaign=external-newsletter&mkt_tok=eyJpIjoiWldWbFpHWTFPR1UyTlRGbSIsInQiOiJ2ZVJBNCtcL2ZsclhTY2NBS0UwblwvbitxNCtRYnY4T2hZQ0NhbkF4TFwvblRtT3lucnhcL285STNuYmFDbDZIWkl0K2gzYzFsbDl2TGhXNWVuOFFRdnNcL0xvTXQ0THNiZm5HZ0pEUzlSNWEycW9oa0d0M1ViNnV0emplSml2aW1kUG1uIn0%3D
 
-Summary
+# Summary
 
 This conference made some important Java announcements for the short and long-term. This conference introduced you to how different companies and even the government are using the core Spring Framework and its several related technologies to deliver software and solve the most bleeding edge problems. This conference introduced you to the problems and technologies that you've thought about, want to know more about, and get an update on. Also available besides the conferences and morning sessions were booths by different vendors that you could visit in the evening and ask questions.
 
-Take Aways
+# Take Aways
 
 The JDK 11 was released the week of this conference. A topic during one of the morning sessions gave some announcement on JDK 11 vs JDK 8. A session gave some more details later in the day and code samples of Java 11.  Java 11 with some of its changes may appear a little like Scala when setting a variable or remind a JavaScript developer similarly of how he sets a variable as you.  JDK 8 is a long-term release and will continue to be supported by Oracle w/ updates until 2023.  JDK 11 is also a long-term release and will also get support until 2023.  There will be incremental short-term releases after JDK 11. Oracle apparently won't continue to contribute to the JDK after another year or so.  Pivotal, Azul, and Microsoft are examples of companies that will contribute to the JDK. That can leave one wondering whether the JavaOne conference will be eventually unintentionally cannibalized into the SpringOne conference.
 
@@ -21,7 +21,7 @@ What do companies like T-Mobile use when they need to scale for their data sourc
 
 Finally, getting up to speed on the latest Spring Boot 2.0 and Spring Cloud Data flow was also a lingering them from some of the presentations I attended.
 
-Talks
+# Talks
 Day 1 some free vendor training and Apache Geode Summit:  https://content.pivotal.io/blog/springone-platform-2018-day-1-recap
 Day 2 morning session: https://content.pivotal.io/blog/springone-platform-2018-day-2-recap
 Day 3 morning session: https://content.pivotal.io/blog/springone-platform-2018-day-3-recap
