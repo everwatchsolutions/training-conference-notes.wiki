@@ -44,15 +44,18 @@ https://content.pivotal.io/springone-platform-2018/building-data-environments-fo
 
 JDK 9, 10, 11 and Beyond: Delivering New Feature in the JDK
 https://content.pivotal.io/springone-platform-2018/jdk-9-10-11-and-beyond-delivering-new-feature-in-the-jdk
+This presentation followed up on some announcements that were made in the morning session on the JDK. This went into more details w/ code sample changes.  This gives you a glimpse of what's next in store for the JDK after 11 by discussing how additional releases will come out.  This presentation is a must as it helps drop you hints on what you might need to pick up in Java to grasp some of the changes.  Also, many packages will no longer be part of the SE and many deprecations will be finally cleaned out.  Yes, Java is finally doing the spring cleaning we've wanted. If you have any deprecated calls, you need to get rid of them now. The JVM for JDK 11 will run on a command-line like Scala.
 
 Spring Framework 5.1 on JDK 8 & 11
 https://content.pivotal.io/springone-platform-2018/spring-framework-5-1-on-jdk-8-11
+This presentation went into detail of the context of the relationship w/ the upcoming JDK 11 and Spring Framework 5.1. It tried to hint at latest developments and enhancements for 5.1 as a result of JDK 11. Java 11 introduces new types, so these changes cascaded into Framework.  Framework will have bean streams and GC optimizations as well as improved start-up times.
 
 A Tale of Two Frameworks: Spring Cloud and Istio
 https://content.pivotal.io/springone-platform-2018/a-tale-of-two-frameworks-spring-cloud-and-istio
 
 Upgrading to Spring Boot 2.0
 https://content.pivotal.io/springone-platform-2018/upgrading-to-spring-boot-2-0
+This presentation is one I'll be reviewing again to upgrade to Spring Boot 2.0. It tries to walk you through on what you need to know as a developer to get you to upgrade.
 
 Securing Microservices in Hybrid Cloud
 https://content.pivotal.io/springone-platform-2018/securing-microservices-in-hybrid-cloud
@@ -65,15 +68,19 @@ https://content.pivotal.io/springone-platform-2018/spring-boot-2-0-web-applicati
 
 Next Generation MongoDB: Sessions, Streams, Transactions
 https://content.pivotal.io/springone-platform-2018/next-generation-mongodb-sessions-streams-transactions
+This was an instructive presentation that gave Java code samples using Spring Data on how to use transactions w/ the Spring Data and Mongo 4.x. This also brought in a Mongo developer to show you Mongo specific aspects. 
 
 Demystifying SAML Using Spring Security
 https://content.pivotal.io/springone-platform-2018/demystifying-saml-using-spring-security-2
+This presentation gave a helpful way of understanding SAML via Avenger's Infinity wars. I recommend watching when you need to review SAML. 
 
 Living on the Edge with Spring Cloud Gateway
 https://content.pivotal.io/springone-platform-2018/living-on-the-edge-with-spring-cloud-gateway
+This dropped me a hint on scalability that I needed. This went into coding examples w/ Spring Cloud data flow and gave some interactive aspects as well.
 
 Building Cloud-Native Data-Intensive Applications with Spring
 https://content.pivotal.io/springone-platform-2018/building-cloud-native-data-intensive-applications-with-spring
 
 REST Beyond the Obvious - API Design for Ever-Evolving Systems
 https://content.pivotal.io/springone-platform-2018/rest-beyond-the-obvious-api-design-for-ever-evolving-systems
+This presentation tried to promote and challenge us to use more of the REST service capabilities by using more of HTTP protocol according to my understanding. Whether you agree or disagree, the presentation evokes reflection on the matter.
