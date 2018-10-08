@@ -72,3 +72,8 @@ https://content.pivotal.io/springone-platform-2018/demystifying-saml-using-sprin
 Living on the Edge with Spring Cloud Gateway
 https://content.pivotal.io/springone-platform-2018/living-on-the-edge-with-spring-cloud-gateway
 
+Building Cloud-Native Data-Intensive Applications with Spring
+https://content.pivotal.io/springone-platform-2018/building-cloud-native-data-intensive-applications-with-spring
+
+REST Beyond the Obvious - API Design for Ever-Evolving Systems
+https://content.pivotal.io/springone-platform-2018/rest-beyond-the-obvious-api-design-for-ever-evolving-systems
