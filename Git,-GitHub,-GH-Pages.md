@@ -69,7 +69,7 @@ This tech session is geared toward those that want to learn software development
 1. Modify the websites look and feel by updating the CSS
 1. Clone another git repository
 1. Submit a pull request to update a different first-website repository
-1. Create a new website off a bootstrap template http://startbootstrap.com/
+1. Create a new website off a bootstrap template https://uicookies.com/free-bootstrap-resume-templates/ or http://startbootstrap.com/
 
 ### In Depth Training 
 * https://www.udacity.com/course/how-to-use-git-and-github--ud775 
