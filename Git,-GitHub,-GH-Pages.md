@@ -37,9 +37,8 @@ This tech session is geared toward those that want to learn software development
 1. Create a gh-pages branch
  * Go to your first-website repository on GitHub https://github.com/username/first-website
  * Click Settings
- * Under GitHub PAGES click Launch automatic page generator
- * Click continue to layouts
- * Select a theme and click "Publish Page"
+ * Under GitHub PAGES go to Source and choose "master branch"
+ * Go back to the pages section and choose a theme
  * Within your first-website repository you should see two branches in the branches drop down menu "master" and "gh-pages"
  * Switch to the gh-pages branch to see the files that were create
 1. View your newly hosted website on the internet 
